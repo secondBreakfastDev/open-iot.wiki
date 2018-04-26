@@ -1,7 +1,13 @@
 ### Backlog:
 * Validation, Transformation and Conditions - investigate JSON schema.
+* Plugin interface for Validation and Filtering Engine
+* Plugin interface for Translation and Mapping Engine
+* Plugin interface for Transformation Engine
+* Plugin interface for Action Engine
+* Local cache
 * Backend worker nodes - investigate Docker integration with Prometheus, Java, Maven and Swarm or Kubernetes.
 * Create SNS fulfillment
+
 
 ### LoraWAN
 * http://sandboxelectronics.com/?product=lorago-dock-single-channel-lorawan-gateway
