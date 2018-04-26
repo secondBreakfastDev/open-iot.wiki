@@ -3,6 +3,7 @@
 * Plugin interface for Translation and Mapping Engine
 * Plugin interface for Transformation Engine
 * Plugin interface for Action Engine
+* Broker bridge
 * Local cache
 * Backend worker nodes - investigate Docker integration with Prometheus, Java, Maven and Swarm or Kubernetes.
 * Create SNS fulfillment
