@@ -1,17 +1,12 @@
-### LoraWAN
-* http://sandboxelectronics.com/?product=lorago-dock-single-channel-lorawan-gateway
-* https://www.slideshare.net/MemSQL/building-the-ideal-stack-for-realtime-analytics
-* http://www.instructables.com/id/Use-Lora-Shield-and-RPi-to-Build-a-LoRaWAN-Gateway/
-* https://www.thethingsnetwork.org/wiki/Backend/Home
-* https://github.com/TheThingsNetwork
+### Purpose
+This wiki serves the purpose of project documentation. It should be the most up-to-date source of information regarding the Open IoT project, containing APIs, design decisions, backlog, further reading, etc.
 
-### Redux
-* http://jasonwatmore.com/post/2017/09/16/react-redux-user-registration-and-login-tutorial-example
-* https://medium.com/@stowball/a-dummys-guide-to-redux-and-thunk-in-react-d8904a7005d3
-* https://www.mockapi.io/
+### Motivation
+The motivation behind the project is to build developer-friendly framework for developing and deploying IoT solutions. The current IoT landscape is very diverse and does not offer many free tools that allow prototyping, testing and eventually deploying production-ready IoT solutions that contain:
+* easy-to-use authentication and authorization mechanism;
+* enforcing explicit security model;
+* building a network communication brokers;
+* allowing abstraction of different actors - subjects of brokerage;
+* etc.
 
-### Unit testing
-https://codeutopia.net/blog/2016/06/10/mongoose-models-and-unit-tests-the-definitive-guide/
-
-### Bundling quirks
-* https://github.com/babel/babel/issues/6424
+This solution does not claim that it can solve all of the above-mentioned points, but it tries to provide a technical solution to at least some of them. Any comments, remarks and contributions are most welcome.
