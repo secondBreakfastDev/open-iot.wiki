@@ -1,3 +1,4 @@
+* Privileged applications that are allowed to subscribe to a wildcard topics.
 * Validation, Transformation and Conditions - investigate JSON schema.
 * Plugin interface for Validation and Filtering Engine
 * Plugin interface for Translation and Mapping Engine
