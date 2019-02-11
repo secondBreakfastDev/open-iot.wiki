@@ -7,6 +7,8 @@
 * Exclude: Press on/off button three times within 1.5 seconds while stick is in exclusion mode
 * Reset: Hold the button until the light is yellow. Press the button to confirm
 * Network test: Hold the button until the light is purple. Press the button to confirm
+* [Quick Guide](https://manuals.fibaro.com/content/manuals/en/FGMS-001/FGMS-001-EN-SG.pdf)
+* [Manual](https://manuals.fibaro.com/content/manuals/en/FGMS-001/FGMS-001-EN-T-v2.1.pdf)
 
 ### Everspring AN145/157
 * Include: Press on/off button three times within 1.5 seconds while stick is in inclusion mode
