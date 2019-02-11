@@ -10,6 +10,11 @@
 * [Quick Guide](https://manuals.fibaro.com/content/manuals/en/FGMS-001/FGMS-001-EN-SG.pdf)
 * [Manual](https://manuals.fibaro.com/content/manuals/en/FGMS-001/FGMS-001-EN-T-v2.1.pdf)
 
+### Fibaro FGWP101
+* Include: Press on/off button three times within 1.5 seconds while stick is in inclusion mode
+* Exclude: Press on/off button three times within 1.5 seconds while stick is in exclusion mode
+* [Quick Guide](https://manuals.fibaro.com/content/manuals/en/FGWPx-102/FGWPx-10x-EN-SG.pdf)
+
 ### Everspring AN145/157
 * Include: Press on/off button three times within 1.5 seconds while stick is in inclusion mode
 * Exclude: Press on/off button three times within 1.5 seconds while stick is in exclusion mode
