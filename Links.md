@@ -1,3 +1,6 @@
+### Mosquitto Bridge
+* http://www.steves-internet-guide.com/mosquitto-bridge-configuration/
+
 ### LoraWAN
 * http://sandboxelectronics.com/?product=lorago-dock-single-channel-lorawan-gateway
 * https://www.slideshare.net/MemSQL/building-the-ideal-stack-for-realtime-analytics
