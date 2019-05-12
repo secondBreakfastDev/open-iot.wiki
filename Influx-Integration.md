@@ -36,6 +36,8 @@ services:
         hostname: chronograf
         ports:
             - "8888:8888"
+        volumes:
+            - ./chronograf:/var/lib/chronograf # this will persist the data over lifecycle
 
     influxdb:
         image: influxdb:1.7.5-alpine
@@ -44,17 +46,15 @@ services:
             INFLUXDB_DATA_TRACE_LOGGING_ENABLED: 'true'
             INFLUXDB_DATA_QUERY_LOG_ENABLED: 'true'
             INFLUXDB_LOGGING_LEVEL: 'debug'
-            
             # admin user and pass
             INFLUXDB_ADMIN_USER: openiot
             INFLUXDB_ADMIN_PASSWORD: openiot
-            
             # CLI user and pass
             INFLUX_USERNAME: openiot
             INFLUX_PASSWORD: openiot
         restart: always
         volumes:
-            - ./influxdb:/var/lib/influxdb
+            - ./influxdb:/var/lib/influxdb # this will persist the data over lifecycle
 
 networks:
     default:
