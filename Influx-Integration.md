@@ -1,6 +1,6 @@
 This articles guides you in creating a companion InfluxDB deployment to handle data persistency and easy data retrieval.
 
-# Setup named network for deployment
+# Setup named default network for deployment
 Ensure you have defined a default named bridge network in your open-iot `docker-compose.yml` (must be compose v2.1+):
 
 ```yaml
@@ -21,4 +21,43 @@ You can check the network is created by running `docker network ls -f name=openi
 docker network ls -f name=openiot
 NETWORK ID          NAME                DRIVER              SCOPE
 c3c9b2f69c02        openiot             bridge              local
+```
+
+# Create InfluxDB deployment
+Create a new docker-compose.yml file that configures your InfluxDB service:
+
+```yaml
+version: '2.1'
+
+services:
+
+    chronograf:
+        image: chronograf:latest
+        hostname: chronograf
+        ports:
+            - "8888:8888"
+
+    influxdb:
+        image: influxdb:1.7.5-alpine
+        environment:
+            INFLUXDB_HTTP_AUTH_ENABLED: 'true'
+            INFLUXDB_DATA_TRACE_LOGGING_ENABLED: 'true'
+            INFLUXDB_DATA_QUERY_LOG_ENABLED: 'true'
+            INFLUXDB_LOGGING_LEVEL: 'debug'
+            
+            # admin user and pass
+            INFLUXDB_ADMIN_USER: openiot
+            INFLUXDB_ADMIN_PASSWORD: openiot
+            
+            # CLI user and pass
+            INFLUX_USERNAME: openiot
+            INFLUX_PASSWORD: openiot
+        restart: always
+        volumes:
+            - ./influxdb:/var/lib/influxdb
+
+networks:
+    default:
+        external:
+            name: openiot # this must be the name of your named default network
 ```
