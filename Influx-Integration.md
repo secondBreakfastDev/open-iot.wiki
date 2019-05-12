@@ -21,3 +21,11 @@ networks:
 ```
 
 When you launch the Open IoT service with `docker-compose up -d` a new named network `openiot` will be created and all of the containers in the service configuration will join it under their `hostname` property (or service name if no hostname is specified)
+
+You can check the network is created by running `docker network ls -f name=openiot`. The output should include the new network:
+
+```fish
+docker network ls -f name=openiot
+NETWORK ID          NAME                DRIVER              SCOPE
+c3c9b2f69c02        openiot             bridge              local
+```
