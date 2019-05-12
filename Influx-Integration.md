@@ -61,3 +61,7 @@ networks:
         external:
             name: openiot # this must be the name of your named default network
 ```
+
+# Integrate with influx
+
+Use Open IoT Influx module to push data to the influx instance you just created.
