@@ -64,4 +64,4 @@ networks:
 
 # Integrate with influx
 
-Use Open IoT Influx module to push data to the influx instance you just created.
+Use Open [IoT Influx module](https://github.com/pvorotnikov/open-iot-influx) to push data to the influx instance you just created.
