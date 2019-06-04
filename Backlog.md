@@ -9,3 +9,4 @@
 * Add system topics
 * OpenIoT 2 OpenIoT broker bridge
 * Republish in the scope of the device (not only application)
+* Service discovery endpoints
