@@ -1,3 +1,4 @@
+# Main backlog
 * Fork module
 * Prometheus module
 * SNS module
@@ -10,3 +11,8 @@
 * OpenIoT 2 OpenIoT broker bridge
 * Republish in the scope of the device (not only application)
 * Service discovery endpoints
+
+# Investigation
+* Possible Rabbit substitutes
+  * https://github.com/vernemq/vernemq - especially because of the persistency and authentications. `Note to self:` how about using Redis as message notification mechanism?
+  * https://volantmq.io/ - MQTT5 support! Written in proper language (no Erlang here!)
